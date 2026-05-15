@@ -1,0 +1,10 @@
+perfil_ideal:
+  - "Responsables de compra o operaciones en empresas B2B pequeñas y medianas."
+senales_positivas:
+  - "Menciones públicas de crecimiento, contratación o nuevos productos."
+  - "Rol actual alineado con toma de decisiones (director, fundador, head)."
+exclusiones:
+  - "Cuentas claramente personales, solo estudiantes o reclutadores sin relación con el negocio."
+instrucciones_ambiguiedad: >
+  Si la evidencia pública es escasa o ambigua, asigna puntuación conservadora,
+  etiqueta "bajo" o "medio", y explica en riesgos_o_dudas_es que faltan datos públicos.
